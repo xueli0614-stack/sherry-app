@@ -1,0 +1,5 @@
+{
+  "name": "深度用户画像生成器",
+  "description": "一款由 AI 驱动的用户体验研究工具，可根据产品名称生成深度的心理用户画像。",
+  "requestFramePermissions": []
+}
